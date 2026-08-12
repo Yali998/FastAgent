@@ -1,0 +1,60 @@
+pyproject.toml
+  s_d40d09f0d794cc::t_dabd335bb81e19 26 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a7c5ebeac0510a670a95da3","tool_type":"agent","tool_id":"apply_patch","line_ranges":[{"Single":26}]}]}
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.2",
+  "base_commit_sha": "a9e2b5c261b583dbd39f92669e1b01272a12dcf1",
+  "prompts": {},
+  "sessions": {
+    "s_d40d09f0d794cc": {
+      "agent_id": {
+        "tool": "trae",
+        "id": "6a7c5daeac0510a670a95d15",
+        "model": "gpt-5.5__dev"
+      },
+      "human_author": "Yali <tangyali@bytedance.com>"
+    }
+  },
+  "attestation_metadata": {
+    "pyproject.toml": [
+      {
+        "hash": "s_d40d09f0d794cc::t_dabd335bb81e19",
+        "line_ranges": [
+          {
+            "Single": 26
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a7c5ebeac0510a670a95da3",
+            "tool_type": "agent",
+            "tool_id": "apply_patch",
+            "line_ranges": [
+              {
+                "Single": 26
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "remote_transcripts": {
+    "s_d40d09f0d794cc": {
+      "tool": "trae",
+      "conversation_id": "6a7c5daeac0510a670a95d15",
+      "session_id": "6a7c5daeac0510a670a95d15",
+      "status": "remote_only",
+      "message": "Remote transcript resolution is not implemented yet for TRAE prompts."
+    },
+    "s_d40d09f0d794cc::t_dabd335bb81e19": {
+      "tool": "trae",
+      "conversation_id": "6a7c5daeac0510a670a95d15",
+      "session_id": "6a7c5daeac0510a670a95d15",
+      "status": "remote_only",
+      "message": "Remote transcript resolution is not implemented yet for TRAE prompts."
+    }
+  }
+}
